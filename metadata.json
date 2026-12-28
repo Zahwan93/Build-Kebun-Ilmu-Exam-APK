@@ -1,0 +1,6 @@
+{
+  "name": "Kebun Ilmu Exam",
+  "description": "Browser ujian modern, dinamis, dan aman untuk LMS Kebun Ilmu dengan pemantauan baterai, jaringan, dan mode fokus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Kebun Ilmu Exam</string>
+    <string name="portal_subtitle">Browser Ujian Aman &amp; Terintegrasi</string>
+    <string name="btn_start_exam">Mulai Ujian</string>
+    <string name="btn_exit_exam">Keluar Ujian</string>
+    <string name="btn_continue_exam">Lanjutkan Ujian</string>
+    <string name="btn_reload">Muat Ulang</string>
+    <string name="btn_test_connection">Cek Koneksi</string>
+    <string name="btn_settings">Pengaturan</string>
+    <string name="cd_app_logo">Logo Kebun Ilmu</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_forward">Maju</string>
+    <string name="cd_home_lms">Halaman Login LMS</string>
+    <string name="cd_refresh">Muat ulang halaman</string>
+    <string name="cd_fullscreen">Mode layar penuh</string>
+    <string name="cd_exit_exam">Keluar dari mode ujian</string>
+    <string name="cd_toggle_theme">Ubah tema terang atau gelap</string>
+    <string name="cd_settings">Buka pengaturan ujian</string>
+    <string name="cd_security_shield">Status keamanan mode ujian</string>
+</resources>
