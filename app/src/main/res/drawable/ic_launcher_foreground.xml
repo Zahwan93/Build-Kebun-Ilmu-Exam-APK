@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_kebun_ilmu_foreground_1798426847051"
+        android:drawable="@drawable/logo_kebun_ilmu"
         android:gravity="center" />
 </layer-list>

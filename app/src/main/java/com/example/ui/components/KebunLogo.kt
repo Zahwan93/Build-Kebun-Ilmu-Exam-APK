@@ -1,13 +1,11 @@
 package com.example.ui.components
 
 import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
@@ -17,15 +15,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import coil.compose.SubcomposeAsyncImage
-import coil.request.ImageRequest
 import com.example.R
-import com.example.data.ExamConstants
 
 @Composable
 fun KebunLogoBadge(
@@ -38,7 +32,6 @@ fun KebunLogoBadge(
     innerPadding: Dp = 4.dp,
     elevation: Dp = 0.dp,
 ) {
-    val context = LocalContext.current
     Surface(
         modifier = modifier
             .size(size)
@@ -54,34 +47,11 @@ fun KebunLogoBadge(
                 .clip(shape),
             contentAlignment = Alignment.Center,
         ) {
-            SubcomposeAsyncImage(
-                model = ImageRequest.Builder(context)
-                    .data(ExamConstants.BRAND_LOGO_URL)
-                    .crossfade(true)
-                    .build(),
+            Image(
+                painter = painterResource(R.drawable.logo_kebun_ilmu),
                 contentDescription = stringResource(R.string.cd_app_logo),
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.fillMaxSize(),
-                loading = {
-                    Image(
-                        painter = painterResource(R.drawable.ic_kebun_ilmu_foreground_1798426847051),
-                        contentDescription = stringResource(R.string.cd_app_logo),
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .clip(CircleShape),
-                    )
-                },
-                error = {
-                    Image(
-                        painter = painterResource(R.drawable.ic_kebun_ilmu_foreground_1798426847051),
-                        contentDescription = stringResource(R.string.cd_app_logo),
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .clip(CircleShape),
-                    )
-                },
             )
         }
     }
